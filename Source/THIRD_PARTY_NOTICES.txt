@@ -1,0 +1,18 @@
+AOD Balance Editor is an unofficial modding utility.
+Game trademarks and assets belong to their respective owners.
+No original game binaries, assets, or complete exported game JSON are included.
+
+Build-time upstream components:
+UAssetGUI v1.1.0 / UAssetAPI — MIT (https://github.com/atenfyr/UAssetGUI)
+Repak v0.2.2 — MIT OR Apache-2.0 (https://github.com/trumank/repak)
+Microsoft .NET 8 Windows Desktop runtime — official redistributable packages
+  https://dotnet.microsoft.com/download/dotnet/8.0
+The build retrieves the original pinned tool license and notice texts and
+preserves the official runtime archive license and third-party notice files.
+These are included in the payload under Notices and dotnet. The Tools & build
+tab provides access to the extracted notices. Review full applicable terms
+before external distribution. Proprietary Oodle binaries are NOT bundled.
+
+PyInstaller — https://github.com/pyinstaller/pyinstaller
+Python — https://docs.python.org/3/license.html
+Tcl/Tk — https://www.tcl.tk/software/tcltk/license.html

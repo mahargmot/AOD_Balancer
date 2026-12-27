@@ -1,0 +1,2055 @@
+{
+  "schema": 1,
+  "assets": {
+    "time": {
+      "input_member": "Mod_AOD/TimeOfDay.json",
+      "sha256": "8410db3c5105acc43c3827b2205e10aa88138529ecff81e9a15fd1452c459e30",
+      "asset_path": "Achilles/Content/Code/TimeOfDayConstants_BP.uasset",
+      "export_version": "Serialized with UAssetAPI 1.1.0 (8b8687a)",
+      "separate_exports": true
+    },
+    "projectiles": {
+      "input_member": "Mod_AOD/Projectiles.json",
+      "sha256": "085ab5655c9e4ebe902bd0666eac0016d61bafda9dc1a051874274aa8b8d62f0",
+      "asset_path": "Achilles/Content/Code/ProjectileConstants_BP.uasset",
+      "export_version": "Serialized with UAssetAPI 1.1.0 (8b8687a)",
+      "separate_exports": true
+    },
+    "rogue": {
+      "input_member": "Mod_AOD/Rogue_Data.json",
+      "sha256": "d3192e53697a7de8a1c975a9ce6d0ba7efc50da8fa80a562b5c421a4a7a3b683",
+      "asset_path": "Achilles/Content/DataAssets/PlayerUnits/Human_Rogue/Multiplayer/MPHumanRogueMeleeAttackConstants.uasset",
+      "export_version": "Serialized with UAssetAPI 1.1.0 (8b8687a)",
+      "separate_exports": true
+    },
+    "mp_projectiles": {
+      "asset_path": "Achilles/Content/Code/MultiplayerConstants/MPProjectileConstants_BP.uasset"
+    },
+    "mp_time": {
+      "asset_path": "Achilles/Content/Code/MultiplayerConstants/MPTimeOfDayConstants_BP.uasset"
+    }
+  },
+  "fields": [
+    {
+      "key": "time_daylength",
+      "group": "Time of day",
+      "setting": "Day length",
+      "original": 143.75,
+      "minimum_exclusive": 0,
+      "minimum_inclusive": null,
+      "notes": "Raw duration (likely seconds). Transition blends unchanged.",
+      "targets": [
+        {
+          "asset": "time",
+          "path": [
+            "Exports",
+            1,
+            "Data",
+            5,
+            "Value",
+            1,
+            "Value"
+          ],
+          "export": "Default__TimeOfDayConstants_BP_C",
+          "property": "DayLength",
+          "array_index": 0,
+          "original": 143.75
+        }
+      ]
+    },
+    {
+      "key": "time_nightlength",
+      "group": "Time of day",
+      "setting": "Night length",
+      "original": 138.0,
+      "minimum_exclusive": 0,
+      "minimum_inclusive": null,
+      "notes": "Raw duration (likely seconds). Transition blends unchanged.",
+      "targets": [
+        {
+          "asset": "time",
+          "path": [
+            "Exports",
+            1,
+            "Data",
+            5,
+            "Value",
+            3,
+            "Value"
+          ],
+          "export": "Default__TimeOfDayConstants_BP_C",
+          "property": "NightLength",
+          "array_index": 0,
+          "original": 138.0
+        }
+      ]
+    },
+    {
+      "key": "arbalest_field_damage",
+      "group": "Arbalest (field)",
+      "setting": "Damage",
+      "original": 20.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            5,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Arbalest Bolt_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 20.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            3,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Arbalest Bolt Emboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 20.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            4,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Arbalest Bolt Horrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 20.0
+        }
+      ]
+    },
+    {
+      "key": "arbalest_field_armour_shred_damage",
+      "group": "Arbalest (field)",
+      "setting": "Armor shred",
+      "original": 25.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            5,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Arbalest Bolt_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 25.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            3,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Arbalest Bolt Emboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 25.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            4,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Arbalest Bolt Horrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 25.0
+        }
+      ]
+    },
+    {
+      "key": "arbalest_tower_damage",
+      "group": "Arbalest (tower)",
+      "setting": "Damage",
+      "original": 20.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Garrison/tower projectile; preserve its own balance.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            6,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "ArbalestBoltTower_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 20.0
+        }
+      ]
+    },
+    {
+      "key": "arbalest_tower_armour_shred_damage",
+      "group": "Arbalest (tower)",
+      "setting": "Armor shred",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Garrison/tower projectile; preserve its own balance.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            6,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "ArbalestBoltTower_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "hunter_field_damage",
+      "group": "Hunter (field)",
+      "setting": "Damage",
+      "original": 16.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            31,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HunterArrow_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 16.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            32,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HunterArrowEmboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 16.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            33,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HunterArrowHorrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 16.0
+        }
+      ]
+    },
+    {
+      "key": "hunter_field_armour_shred_damage",
+      "group": "Hunter (field)",
+      "setting": "Armor shred",
+      "original": 16.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            31,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HunterArrow_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 16.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            32,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HunterArrowEmboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 16.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            33,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HunterArrowHorrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 16.0
+        }
+      ]
+    },
+    {
+      "key": "hunter_tower_damage",
+      "group": "Hunter (tower)",
+      "setting": "Damage",
+      "original": 16.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Garrison/tower projectile; preserve its own balance.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            34,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HunterArrowTower_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 16.0
+        }
+      ]
+    },
+    {
+      "key": "hunter_tower_armour_shred_damage",
+      "group": "Hunter (tower)",
+      "setting": "Armor shred",
+      "original": 21.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Garrison/tower projectile; preserve its own balance.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            34,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HunterArrowTower_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 21.0
+        }
+      ]
+    },
+    {
+      "key": "ballista_damage",
+      "group": "Ballista",
+      "setting": "Damage",
+      "original": 10.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Splash damage component linked to tower projectile.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            125,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "ProjectileSplashConstants_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        }
+      ]
+    },
+    {
+      "key": "ballista_armour_shred_damage",
+      "group": "Ballista",
+      "setting": "Armor shred",
+      "original": 10.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Splash damage component linked to tower projectile.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            125,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "ProjectileSplashConstants_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 10.0
+        }
+      ]
+    },
+    {
+      "key": "grand_ballista_damage",
+      "group": "Grand Ballista",
+      "setting": "Damage",
+      "original": 45.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Splash damage component linked to tower projectile.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            118,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "ProjectileSplashConstants3_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 45.0
+        }
+      ]
+    },
+    {
+      "key": "grand_ballista_armour_shred_damage",
+      "group": "Grand Ballista",
+      "setting": "Armor shred",
+      "original": 45.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Splash damage component linked to tower projectile.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            118,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "ProjectileSplashConstants3_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 45.0
+        }
+      ]
+    },
+    {
+      "key": "rogue_damage",
+      "group": "Rogue",
+      "setting": "Damage (base)",
+      "original": 3.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Multiplayer melee attack start_value.",
+      "targets": [
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            0,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "start_value",
+          "array_index": 0,
+          "original": 3.0
+        }
+      ]
+    },
+    {
+      "key": "rogue_damage_variants",
+      "group": "Rogue",
+      "setting": "Damage (variants)",
+      "original": 7.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "All ten value_array entries share 7. Their in-game roles are unverified.",
+      "targets": [
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            1,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 0,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            2,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 1,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            3,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 2,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            4,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 3,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            5,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 4,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            6,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 5,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            7,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 6,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            8,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 7,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            9,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 8,
+          "original": 7.0
+        },
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            11,
+            "Value",
+            10,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "value_array",
+          "array_index": 9,
+          "original": 7.0
+        }
+      ]
+    },
+    {
+      "key": "rogue_armour_shred_damage",
+      "group": "Rogue",
+      "setting": "Armor shred",
+      "original": 5.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Multiplayer melee attack start_value.",
+      "targets": [
+        {
+          "asset": "rogue",
+          "path": [
+            "Exports",
+            0,
+            "Data",
+            13,
+            "Value",
+            0,
+            "Value"
+          ],
+          "export": "MPHumanRogueMeleeAttackConstants",
+          "property": "start_value",
+          "array_index": 0,
+          "original": 5.0
+        }
+      ]
+    },
+    {
+      "key": "impaler_damage",
+      "group": "Impaler",
+      "setting": "Damage",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            37,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            35,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile Emboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            36,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile Horrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "impaler_armour_shred_damage",
+      "group": "Impaler",
+      "setting": "Armor shred",
+      "original": 40.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            37,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 40.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            35,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile Emboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 40.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            36,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile Horrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 40.0
+        }
+      ]
+    },
+    {
+      "key": "archer_field_damage",
+      "group": "Archer (field)",
+      "setting": "Damage",
+      "original": 10.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            9,
+            "Data",
+            0,
+            "Value"
+          ],
+          "export": "Archer Arrow_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            7,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "Archer Arrow Emboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            8,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "Archer Arrow Horrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        }
+      ]
+    },
+    {
+      "key": "archer_tower_damage",
+      "group": "Archer (tower)",
+      "setting": "Damage",
+      "original": 10.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            11,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "ArcherTowerArrow_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        }
+      ]
+    },
+    {
+      "key": "archer_field_armour_shred_damage",
+      "group": "Archer (field)",
+      "setting": "Armor shred",
+      "original": 1.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Direct armor shred on normal, emboldened, horrified and fire-arrow projectiles; tower arrow is separately scaled.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            9,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Archer Arrow_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 1.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            7,
+            "Data",
+            3,
+            "Value"
+          ],
+          "export": "Archer Arrow Emboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 1.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            8,
+            "Data",
+            3,
+            "Value"
+          ],
+          "export": "Archer Arrow Horrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 1.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            10,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Archer Fire Arrow_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 1.0
+        }
+      ]
+    },
+    {
+      "key": "archer_tower_armour_shred_damage",
+      "group": "Archer (tower)",
+      "setting": "Armor shred",
+      "original": 5.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            11,
+            "Data",
+            3,
+            "Value"
+          ],
+          "export": "ArcherTowerArrow_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 5.0
+        }
+      ]
+    },
+    {
+      "key": "harbinger_field_damage",
+      "group": "Harbinger (field)",
+      "setting": "Damage",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            26,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HarbingerProjectile_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            27,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HarbingerProjectileEmboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            28,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HarbingerProjectileHorrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "harbinger_tower_damage",
+      "group": "Harbinger (tower)",
+      "setting": "Damage",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            29,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HarbingerProjectileTower_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "harbinger_field_armour_shred_damage",
+      "group": "Harbinger (field)",
+      "setting": "Armor shred",
+      "original": 2.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            26,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HarbingerProjectile_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 2.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            27,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HarbingerProjectileEmboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 2.0
+        },
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            28,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HarbingerProjectileHorrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 2.0
+        }
+      ]
+    },
+    {
+      "key": "harbinger_tower_armour_shred_damage",
+      "group": "Harbinger (tower)",
+      "setting": "Armor shred",
+      "original": 2.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "projectiles",
+          "path": [
+            "Exports",
+            29,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HarbingerProjectileTower_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 2.0
+        }
+      ]
+    },
+    {
+      "key": "mp_arbalest_field_damage",
+      "group": "Arbalest (field)",
+      "setting": "Damage",
+      "original": 20.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            5,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Arbalest Bolt_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 20.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            3,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Arbalest Bolt Emboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 20.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            4,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Arbalest Bolt Horrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 20.0
+        }
+      ]
+    },
+    {
+      "key": "mp_arbalest_field_armour_shred_damage",
+      "group": "Arbalest (field)",
+      "setting": "Armor shred",
+      "original": 25.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            5,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Arbalest Bolt_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 25.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            3,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Arbalest Bolt Emboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 25.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            4,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Arbalest Bolt Horrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 25.0
+        }
+      ]
+    },
+    {
+      "key": "mp_arbalest_tower_damage",
+      "group": "Arbalest (tower)",
+      "setting": "Damage",
+      "original": 20.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Garrison/tower projectile; preserve its own balance.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            6,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "ArbalestBoltTower_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 20.0
+        }
+      ]
+    },
+    {
+      "key": "mp_arbalest_tower_armour_shred_damage",
+      "group": "Arbalest (tower)",
+      "setting": "Armor shred",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Garrison/tower projectile; preserve its own balance.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            6,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "ArbalestBoltTower_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "mp_hunter_field_damage",
+      "group": "Hunter (field)",
+      "setting": "Damage",
+      "original": 16.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            31,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HunterArrow_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 16.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            32,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HunterArrowEmboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 16.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            33,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HunterArrowHorrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 16.0
+        }
+      ]
+    },
+    {
+      "key": "mp_hunter_field_armour_shred_damage",
+      "group": "Hunter (field)",
+      "setting": "Armor shred",
+      "original": 16.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            31,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HunterArrow_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 16.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            32,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HunterArrowEmboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 16.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            33,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HunterArrowHorrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 16.0
+        }
+      ]
+    },
+    {
+      "key": "mp_hunter_tower_damage",
+      "group": "Hunter (tower)",
+      "setting": "Damage",
+      "original": 16.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Garrison/tower projectile; preserve its own balance.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            34,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HunterArrowTower_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 16.0
+        }
+      ]
+    },
+    {
+      "key": "mp_hunter_tower_armour_shred_damage",
+      "group": "Hunter (tower)",
+      "setting": "Armor shred",
+      "original": 21.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Garrison/tower projectile; preserve its own balance.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            34,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HunterArrowTower_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 21.0
+        }
+      ]
+    },
+    {
+      "key": "mp_ballista_damage",
+      "group": "Ballista",
+      "setting": "Damage",
+      "original": 10.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Splash damage component linked to tower projectile.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            125,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "ProjectileSplashConstants_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        }
+      ]
+    },
+    {
+      "key": "mp_ballista_armour_shred_damage",
+      "group": "Ballista",
+      "setting": "Armor shred",
+      "original": 10.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Splash damage component linked to tower projectile.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            125,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "ProjectileSplashConstants_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 10.0
+        }
+      ]
+    },
+    {
+      "key": "mp_grand_ballista_damage",
+      "group": "Grand Ballista",
+      "setting": "Damage",
+      "original": 45.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Splash damage component linked to tower projectile.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            118,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "ProjectileSplashConstants3_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 45.0
+        }
+      ]
+    },
+    {
+      "key": "mp_grand_ballista_armour_shred_damage",
+      "group": "Grand Ballista",
+      "setting": "Armor shred",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Splash damage component linked to tower projectile.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            118,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "ProjectileSplashConstants3_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "mp_impaler_damage",
+      "group": "Impaler",
+      "setting": "Damage",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            37,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            35,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile Emboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            36,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile Horrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "mp_impaler_armour_shred_damage",
+      "group": "Impaler",
+      "setting": "Armor shred",
+      "original": 40.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Applies to normal, emboldened and horrified projectiles.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            37,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 40.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            35,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile Emboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 40.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            36,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "Impaler Unit Projectile Horrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 40.0
+        }
+      ]
+    },
+    {
+      "key": "mp_archer_field_damage",
+      "group": "Archer (field)",
+      "setting": "Damage",
+      "original": 10.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            9,
+            "Data",
+            0,
+            "Value"
+          ],
+          "export": "Archer Arrow_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            7,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "Archer Arrow Emboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            8,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "Archer Arrow Horrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "export": "Archer Fire Arrow_GEN_VARIABLE",
+          "path": [
+            "Exports",
+            10,
+            "Data",
+            1,
+            "Value"
+          ],
+          "property": "damage",
+          "array_index": 0,
+          "original": 5.0
+        }
+      ]
+    },
+    {
+      "key": "mp_archer_tower_damage",
+      "group": "Archer (tower)",
+      "setting": "Damage",
+      "original": 10.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            11,
+            "Data",
+            1,
+            "Value"
+          ],
+          "export": "ArcherTowerArrow_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 10.0
+        }
+      ]
+    },
+    {
+      "key": "mp_archer_field_armour_shred_damage",
+      "group": "Archer (field)",
+      "setting": "Armor shred",
+      "original": 1.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Direct armor shred on normal, emboldened, horrified and fire-arrow projectiles; tower arrow is separately scaled.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            9,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "Archer Arrow_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 1.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            7,
+            "Data",
+            3,
+            "Value"
+          ],
+          "export": "Archer Arrow Emboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 1.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            8,
+            "Data",
+            3,
+            "Value"
+          ],
+          "export": "Archer Arrow Horrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 1.0
+        }
+      ]
+    },
+    {
+      "key": "mp_archer_tower_armour_shred_damage",
+      "group": "Archer (tower)",
+      "setting": "Armor shred",
+      "original": 5.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            11,
+            "Data",
+            3,
+            "Value"
+          ],
+          "export": "ArcherTowerArrow_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 5.0
+        }
+      ]
+    },
+    {
+      "key": "mp_harbinger_field_damage",
+      "group": "Harbinger (field)",
+      "setting": "Damage",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            26,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HarbingerProjectile_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            27,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HarbingerProjectileEmboldened_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            28,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HarbingerProjectileHorrified_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "mp_harbinger_tower_damage",
+      "group": "Harbinger (tower)",
+      "setting": "Damage",
+      "original": 30.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            29,
+            "Data",
+            2,
+            "Value"
+          ],
+          "export": "HarbingerProjectileTower_GEN_VARIABLE",
+          "property": "damage",
+          "array_index": 0,
+          "original": 30.0
+        }
+      ]
+    },
+    {
+      "key": "mp_harbinger_field_armour_shred_damage",
+      "group": "Harbinger (field)",
+      "setting": "Armor shred",
+      "original": 2.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            26,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HarbingerProjectile_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 2.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            27,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HarbingerProjectileEmboldened_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 2.0
+        },
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            28,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HarbingerProjectileHorrified_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 2.0
+        }
+      ]
+    },
+    {
+      "key": "mp_harbinger_tower_armour_shred_damage",
+      "group": "Harbinger (tower)",
+      "setting": "Armor shred",
+      "original": 2.0,
+      "minimum_exclusive": null,
+      "minimum_inclusive": 0,
+      "notes": "Named projectile export; direct damage base, not total DPS.",
+      "targets": [
+        {
+          "asset": "mp_projectiles",
+          "path": [
+            "Exports",
+            29,
+            "Data",
+            4,
+            "Value"
+          ],
+          "export": "HarbingerProjectileTower_GEN_VARIABLE",
+          "property": "armour_shred_damage",
+          "array_index": 0,
+          "original": 2.0
+        }
+      ]
+    },
+    {
+      "key": "mp_time_daylength",
+      "group": "Time of day",
+      "setting": "Day length",
+      "original": 143.75,
+      "minimum_exclusive": 0,
+      "minimum_inclusive": null,
+      "notes": "Raw duration (likely seconds). Transition blends unchanged.",
+      "targets": [
+        {
+          "asset": "mp_time",
+          "path": [
+            "Exports",
+            1,
+            "Data",
+            5,
+            "Value",
+            1,
+            "Value"
+          ],
+          "export": "Default__MPTimeOfDayConstants_BP_C",
+          "property": "DayLength",
+          "array_index": 0,
+          "original": 143.75
+        }
+      ]
+    },
+    {
+      "key": "mp_time_nightlength",
+      "group": "Time of day",
+      "setting": "Night length",
+      "original": 138.0,
+      "minimum_exclusive": 0,
+      "minimum_inclusive": null,
+      "notes": "Raw duration (likely seconds). Transition blends unchanged.",
+      "targets": [
+        {
+          "asset": "mp_time",
+          "path": [
+            "Exports",
+            1,
+            "Data",
+            5,
+            "Value",
+            3,
+            "Value"
+          ],
+          "export": "Default__MPTimeOfDayConstants_BP_C",
+          "property": "NightLength",
+          "array_index": 0,
+          "original": 138.0
+        }
+      ]
+    }
+  ]
+}
